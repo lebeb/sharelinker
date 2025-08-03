@@ -21,6 +21,7 @@ class DocumentController extends Controller
 
     public function store(Request $request)
     {
+
         $request->validate([
             'titre' => 'required|string|max:255',
             'url_sharepoint' => 'required|url',
