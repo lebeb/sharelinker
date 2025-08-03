@@ -15,16 +15,6 @@
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
-                    <x-nav-link :href="route('file.show', 1)" :active="request()->routeIs('file.show')">
-    Document test
-</x-nav-link>
-@auth
-    @if(Auth::user()->is_admin)
-        <x-nav-link :href="route('documents.index')" :active="request()->routeIs('documents.*')">
-            Admin - Documents
-        </x-nav-link>
-    @endif
-@endauth
                 </div>
             </div>
 
